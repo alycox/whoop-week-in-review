@@ -1,4 +1,5 @@
-WHOOP Week in Review
+WHOOP Week in Review (In progress)
+
 A Node.js and Express backend that integrates with the WHOOP API to retrieve user recovery and daily strain data, calculate personalized strain targets, and generate weekly training balance summaries using OAuth 2.0 authentication.
 Project Overview
 WHOOP Week in Review is a mobile application in development designed to help athletes better understand their weekly training balance by comparing physiological recovery scores against daily workout strain.
