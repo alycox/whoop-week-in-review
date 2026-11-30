@@ -58,7 +58,7 @@ app.get('/oauth/callback', async (req, res) => {
     );
 
     const accessToken = tokenResponse.data.access_token;
-    console.log("ACCESS TOKEN:", accessToken);
+    console.log("WHOOP access token successfully retrieved.");
 
     // Call WHOOP API
     const profileResponse = await axios.get(
